@@ -36,7 +36,7 @@ Les libellés de couples sont conservés tels qu’ils figurent dans le PDF. Auc
 | INV-026 | Couple kasola | 0811717235 | [INV-026.html](./invitations_generees/INV-026.html) |
 | INV-027 | Couple tshiyoyi | 0993777468 | [INV-027.html](./invitations_generees/INV-027.html) |
 | INV-028 | Maman Lauriane | 0995202505 | [INV-028.html](./invitations_generees/INV-028.html) |
-| INV-029 | Maman sera | 0990222257 | [INV-029.html](./invitations_generees/INV-029.html) |
+| INV-029 | Prisca gwej | 0995249127 | [INV-029.html](./invitations_generees/INV-029.html) |
 | INV-030 | Couple papa Alphonse | 0827804627 | [INV-030.html](./invitations_generees/INV-030.html) |
 | INV-031 | Couple Alain tshilumba | 0851374253 | [INV-031.html](./invitations_generees/INV-031.html) |
 | INV-032 | Couple papa papy | 0970532281 | [INV-032.html](./invitations_generees/INV-032.html) |
@@ -79,7 +79,7 @@ Les libellés de couples sont conservés tels qu’ils figurent dans le PDF. Auc
 | INV-069 | Papa monimambo subamien | 0997203259 | [INV-069.html](./invitations_generees/INV-069.html) |
 | INV-070 | Papa jean pierre | 0976666599 | [INV-070.html](./invitations_generees/INV-070.html) |
 | INV-071 | Germando et danny | 0819952438 | [INV-071.html](./invitations_generees/INV-071.html) |
-| INV-072 | Yannick et victoire | 0992854003 | [INV-072.html](./invitations_generees/INV-072.html) |
+| INV-072 | Yannick | 0992854003 | [INV-072.html](./invitations_generees/INV-072.html) |
 | INV-073 | Splendide et Deborah | 0855364042 | [INV-073.html](./invitations_generees/INV-073.html) |
 | INV-074 | Agathe | 0975978885 | [INV-074.html](./invitations_generees/INV-074.html) |
 | INV-075 | Couple Cyrille | Numéro manquant | [INV-075.html](./invitations_generees/INV-075.html) |
@@ -104,3 +104,60 @@ Les libellés de couples sont conservés tels qu’ils figurent dans le PDF. Auc
 | INV-075 | Couple Cyrille | [INV-075.html](./invitations_generees/INV-075.html) | Numéro à demander |
 | INV-076 | Couple maître elie banza | [INV-076.html](./invitations_generees/INV-076.html) | Numéro à demander |
 | INV-077 | Couple pascal Kyungu | [INV-077.html](./invitations_generees/INV-077.html) | Numéro à demander |
+
+
+## === NOUVELLES INVITATIONS (INV-088 À INV-136) ===
+
+49 invitations ajoutées à partir de **jbm_(M).docx**. Richard C., barré dans la source, est exclu. Les tables ne sont pas indiquées dans la liste : chaque nouvelle invitation affiche **Null**. Les coordonnées incertaines ou noms incomplets sont signalés dans le tableau.
+
+| ID | Nom de l’invité / Couple | Numéro de téléphone | Fichier HTML |
+|---|---|---|---|
+| INV-088 | Couple Miller | +27 65 144 6605 | [INV-088.html](./invitations_generees/INV-088.html) |
+| INV-089 | Couple Aaron & Tshim | 0853 154 134 | [INV-089.html](./invitations_generees/INV-089.html) |
+| INV-090 | Couple Gomer | Numéro manquant | [INV-090.html](./invitations_generees/INV-090.html) |
+| INV-091 | Couple Mike & Maukac | 0974 502 237 | [INV-091.html](./invitations_generees/INV-091.html) |
+| INV-092 | Couple Prince & Andy | 0990 416 649 | [INV-092.html](./invitations_generees/INV-092.html) |
+| INV-093 | Couple Sevi & Mechack | 0976 818 274 | [INV-093.html](./invitations_generees/INV-093.html) |
+| INV-094 | Couple Ornella & Eluis | Numéro manquant | [INV-094.html](./invitations_generees/INV-094.html) |
+| INV-095 | Couple Jeff | 0970 151 901 | [INV-095.html](./invitations_generees/INV-095.html) |
+| INV-096 | Couple Gedeon | Numéro manquant | [INV-096.html](./invitations_generees/INV-096.html) |
+| INV-097 | Couple Rudy | 0995 888 681 | [INV-097.html](./invitations_generees/INV-097.html) |
+| INV-098 | Couple Rapha | Numéro manquant | [INV-098.html](./invitations_generees/INV-098.html) |
+| INV-099 | Couple Chidro & Manja Jean | 0975 843 557 | [INV-099.html](./invitations_generees/INV-099.html) |
+| INV-100 | Couple Deborah | Numéro manquant | [INV-100.html](./invitations_generees/INV-100.html) |
+| INV-101 | Couple Emma Tshi… (nom à compléter) | 0975 594 752 | [INV-101.html](./invitations_generees/INV-101.html) |
+| INV-102 | Ange C. | Numéro manquant | [INV-102.html](./invitations_generees/INV-102.html) |
+| INV-103 | Emma C. | Numéro manquant | [INV-103.html](./invitations_generees/INV-103.html) |
+| INV-104 | Espoir & Paris | 0978 482 384 | [INV-104.html](./invitations_generees/INV-104.html) |
+| INV-105 | Deborah C. | Numéro manquant | [INV-105.html](./invitations_generees/INV-105.html) |
+| INV-106 | Dorcas Mbelu | Numéro manquant | [INV-106.html](./invitations_generees/INV-106.html) |
+| INV-107 | Da Noelly | Numéro manquant | [INV-107.html](./invitations_generees/INV-107.html) |
+| INV-108 | Maman Nana | 0850 894 098 | [INV-108.html](./invitations_generees/INV-108.html) |
+| INV-109 | Maman Chico | 0851 918 66 (tel qu’écrit, à vérifier) | [INV-109.html](./invitations_generees/INV-109.html) |
+| INV-110 | Clarisse | 0991 537 305 | [INV-110.html](./invitations_generees/INV-110.html) |
+| INV-111 | José | 0994 526 230 | [INV-111.html](./invitations_generees/INV-111.html) |
+| INV-112 | Papa Olivier | 0979 341 937 | [INV-112.html](./invitations_generees/INV-112.html) |
+| INV-113 | Mr Famille | 0819 989 999 | [INV-113.html](./invitations_generees/INV-113.html) |
+| INV-114 | Couple Argay | Numéro manquant | [INV-114.html](./invitations_generees/INV-114.html) |
+| INV-115 | Couple Auguy | 0997 216 394 | [INV-115.html](./invitations_generees/INV-115.html) |
+| INV-116 | Couple Claude | 0998 797 006 | [INV-116.html](./invitations_generees/INV-116.html) |
+| INV-117 | Couple Micnel | 0991 829 099 | [INV-117.html](./invitations_generees/INV-117.html) |
+| INV-118 | Couple Jeanne | 0859 098 523 | [INV-118.html](./invitations_generees/INV-118.html) |
+| INV-119 | Couple Pablo | 0816 061 274 | [INV-119.html](./invitations_generees/INV-119.html) |
+| INV-120 | Couple Egid | Numéro manquant | [INV-120.html](./invitations_generees/INV-120.html) |
+| INV-121 | Couple Alain | 0853 493 840 | [INV-121.html](./invitations_generees/INV-121.html) |
+| INV-122 | Couple Miriam | Numéro manquant | [INV-122.html](./invitations_generees/INV-122.html) |
+| INV-123 | Couple Gael | 0992 163 585 | [INV-123.html](./invitations_generees/INV-123.html) |
+| INV-124 | Couple Monika | 0850 891 593 | [INV-124.html](./invitations_generees/INV-124.html) |
+| INV-125 | Couple Monique | Numéro manquant | [INV-125.html](./invitations_generees/INV-125.html) |
+| INV-126 | Couple Pauline | Numéro manquant | [INV-126.html](./invitations_generees/INV-126.html) |
+| INV-127 | Couple Odette | Numéro manquant | [INV-127.html](./invitations_generees/INV-127.html) |
+| INV-128 | Couple Maman Mamy & Maman Rose | 0812 532 612 | [INV-128.html](./invitations_generees/INV-128.html) |
+| INV-129 | Couple Tutu Muya | Numéro manquant | [INV-129.html](./invitations_generees/INV-129.html) |
+| INV-130 | Couple Noelly | 0817 708 30 (tel qu’écrit, à vérifier) | [INV-130.html](./invitations_generees/INV-130.html) |
+| INV-131 | Couple Bobo | 0990 406 666 | [INV-131.html](./invitations_generees/INV-131.html) |
+| INV-132 | Couple Emma | +260 971 439 064 | [INV-132.html](./invitations_generees/INV-132.html) |
+| INV-133 | Couple Kolly | Numéro manquant | [INV-133.html](./invitations_generees/INV-133.html) |
+| INV-134 | Couple Placide | Numéro manquant | [INV-134.html](./invitations_generees/INV-134.html) |
+| INV-135 | Couple Papa Lambert | 0999991972 | [INV-135.html](./invitations_generees/INV-135.html) |
+| INV-136 | Couple Erick Rolly | Numéro manquant | [INV-136.html](./invitations_generees/INV-136.html) |
