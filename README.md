@@ -106,9 +106,9 @@ Les libellés de couples sont conservés tels qu’ils figurent dans le PDF. Auc
 | INV-077 | Couple pascal Kyungu | [INV-077.html](./invitations_generees/INV-077.html) | Numéro à demander |
 
 
-## === NOUVELLES INVITATIONS (INV-088 À INV-136) ===
+## === NOUVELLES INVITATIONS (INV-088 À INV-137) ===
 
-49 invitations ajoutées à partir de **jbm_(M).docx**. Richard C., barré dans la source, est exclu. Les tables ne sont pas indiquées dans la liste : chaque nouvelle invitation affiche **Null**. Les coordonnées incertaines ou noms incomplets sont signalés dans le tableau.
+49 invitations ajoutées à partir de **jbm_(M).docx**. Richard C., barré dans la source, est exclu. L’invitation INV-137 a été ajoutée à partir des informations fournies. Les coordonnées incertaines ou noms incomplets sont signalés dans le tableau.
 
 | ID | Nom de l’invité / Couple | Numéro de téléphone | Fichier HTML |
 |---|---|---|---|
@@ -161,3 +161,4 @@ Les libellés de couples sont conservés tels qu’ils figurent dans le PDF. Auc
 | INV-134 | Couple Placide | Numéro manquant | [INV-134.html](./invitations_generees/INV-134.html) |
 | INV-135 | Couple Papa Lambert | 0999991972 | [INV-135.html](./invitations_generees/INV-135.html) |
 | INV-136 | Couple Erick Rolly | Numéro manquant | [INV-136.html](./invitations_generees/INV-136.html) |
+| INV-137 | Couple Josué | 0975368242 | [INV-137.html](./invitations_generees/INV-137.html) |
