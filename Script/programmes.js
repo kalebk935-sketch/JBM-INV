@@ -7,8 +7,8 @@ window.INVITATION_DAY_PROGRAMS = {
       reference: 'Station service PMJ'
     },
     reception: {
-      name: 'Salle Atonium',
-      address: 'Kimbangu coin Kapenda',
+      name: 'Salle Impact',
+      address: 'Avenue kasavubu coin des usines',
       entry: '19h00'
     }
   }

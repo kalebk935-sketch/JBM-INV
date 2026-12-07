@@ -2,7 +2,7 @@
 
 > Document confidentiel : contient les coordonnées téléphoniques des destinataires. Ne pas diffuser avec les invitations.
 
-Entrées du PDF : **87** — couples : **52** — personnes seules : **35**.
+Entrées du PDF : **87** — couples : **51** — personnes seules : **36**.
 
 Les libellés de couples sont conservés tels qu’ils figurent dans le PDF. Aucun nom de conjoint absent de la liste n’a été ajouté.
 
@@ -19,7 +19,7 @@ Les libellés de couples sont conservés tels qu’ils figurent dans le PDF. Auc
 | INV-009 | Émilie | 0997212108 | [INV-009.html](./invitations_generees/INV-009.html) |
 | INV-010 | Eric | 0993207888 | [INV-010.html](./invitations_generees/INV-010.html) |
 | INV-011 | Tocross | 0973519990 | [INV-011.html](./invitations_generees/INV-011.html) |
-| INV-012 | Tina | 0851109729 | [INV-012.html](./invitations_generees/INV-012.html) |
+| INV-012 | Gilbert makangila | 0995286336 | [INV-012.html](./invitations_generees/INV-012.html) |
 | INV-013 | Vero | 0987191196 | [INV-013.html](./invitations_generees/INV-013.html) |
 | INV-014 | Wivine | 0997766293 | [INV-014.html](./invitations_generees/INV-014.html) |
 | INV-015 | Abidem | 0991736098 | [INV-015.html](./invitations_generees/INV-015.html) |
@@ -32,13 +32,13 @@ Les libellés de couples sont conservés tels qu’ils figurent dans le PDF. Auc
 | INV-022 | Couple Manseba Gaston | 0857134546 | [INV-022.html](./invitations_generees/INV-022.html) |
 | INV-023 | Couple Charlene | 0850166742 | [INV-023.html](./invitations_generees/INV-023.html) |
 | INV-024 | Anny maman lecky | Numéro manquant | [INV-024.html](./invitations_generees/INV-024.html) |
-| INV-025 | Couple Serge kimbecha | 0995549158 | [INV-025.html](./invitations_generees/INV-025.html) |
+| INV-025 | Mireille Kayembe | 0995549158 | [INV-025.html](./invitations_generees/INV-025.html) |
 | INV-026 | Couple kasola | 0811717235 | [INV-026.html](./invitations_generees/INV-026.html) |
 | INV-027 | Couple tshiyoyi | 0993777468 | [INV-027.html](./invitations_generees/INV-027.html) |
 | INV-028 | Maman Lauriane | 0995202505 | [INV-028.html](./invitations_generees/INV-028.html) |
 | INV-029 | Prisca gwej | 0995249127 | [INV-029.html](./invitations_generees/INV-029.html) |
 | INV-030 | Couple papa Alphonse | 0827804627 | [INV-030.html](./invitations_generees/INV-030.html) |
-| INV-031 | Couple Alain tshilumba | 0851374253 | [INV-031.html](./invitations_generees/INV-031.html) |
+| INV-031 | Tonny Mutonji | 0970532927 | [INV-031.html](./invitations_generees/INV-031.html) |
 | INV-032 | Couple papa papy | 0970532281 | [INV-032.html](./invitations_generees/INV-032.html) |
 | INV-033 | Couple Léon mpinda | 0977563097 | [INV-033.html](./invitations_generees/INV-033.html) |
 | INV-034 | Couple Nathan tshimanga | 0903335894 | [INV-034.html](./invitations_generees/INV-034.html) |
@@ -92,7 +92,7 @@ Les libellés de couples sont conservés tels qu’ils figurent dans le PDF. Auc
 | INV-082 | Couple polemba Gilbert | 0997091082 | [INV-082.html](./invitations_generees/INV-082.html) |
 | INV-083 | Nadine biteguera | 0998668893 | [INV-083.html](./invitations_generees/INV-083.html) |
 | INV-084 | Couple papa bako | 0997020635 | [INV-084.html](./invitations_generees/INV-084.html) |
-| INV-085 | Chrino et Dieu merci | 0991256900 | [INV-085.html](./invitations_generees/INV-085.html) |
+| INV-085 | Kerene et Christian | 0828406291 | [INV-085.html](./invitations_generees/INV-085.html) |
 | INV-086 | Geriel et jephete | 0973664517 | [INV-086.html](./invitations_generees/INV-086.html) |
 | INV-087 | Éric et Lauren | 0972304585 | [INV-087.html](./invitations_generees/INV-087.html) |
 
