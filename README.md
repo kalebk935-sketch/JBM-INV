@@ -162,3 +162,9 @@ Les libellés de couples sont conservés tels qu’ils figurent dans le PDF. Auc
 | INV-135 | Couple Papa Lambert | 0999991972 | [INV-135.html](./invitations_generees/INV-135.html) |
 | INV-136 | Couple Erick Rolly | Numéro manquant | [INV-136.html](./invitations_generees/INV-136.html) |
 | INV-137 | Couple Josué | 0975368242 | [INV-137.html](./invitations_generees/INV-137.html) |
+
+## Invitation spéciale des mariés
+
+| ID | Destinataires | Code d’accès | Fichier HTML |
+|---|---|---|---|
+| INV-000 | Jessica et Bonheur (les mariés) | 00000 | [INV-000.html](./invitations_generees/INV-000.html) |
