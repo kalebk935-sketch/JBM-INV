@@ -47,8 +47,13 @@ document.querySelectorAll('.venue-section[data-venue]').forEach((section) => {
 
   const places = createVenueElement('div', 'venue-details day-program-frame');
   places.append(
+    createProgramCard('CÉRÉMONIE CIVILE', program.civil, [
+      { label: 'LIEU', value: program.civil.address },
+      { label: 'HEURE', value: program.civil.time }
+    ]),
     createProgramCard('ÉGLISE', program.church, [
       { label: 'ADRESSE', value: program.church.address },
+      { label: 'HEURE', value: program.church.time },
       { label: 'ARRÊT', value: program.church.stop },
       { label: 'REPÈRE', value: program.church.reference }
     ]),
