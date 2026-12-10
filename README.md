@@ -33,7 +33,7 @@ Les libellÃƒÂ©s de couples sont conservÃƒÂ©s tels quÃ¢â‚¬â„¢il
 | INV-023 | Couple Charlene | 0850166742 | [INV-023.html](./invitations_generees/INV-023.html) |
 | INV-024 | Anny maman lecky | NumÃƒÂ©ro manquant | [INV-024.html](./invitations_generees/INV-024.html) |
 | INV-025 | Mireille Kayembe | 0995549158 | [INV-025.html](./invitations_generees/INV-025.html) |
-| INV-026 | Couple kasola | 0811717235 | [INV-026.html](./invitations_generees/INV-026.html) |
+| INV-026 | Sarah et Iren | 0970722227 | [INV-026.html](./invitations_generees/INV-026.html) |
 | INV-027 | Couple tshiyoyi | 0993777468 | [INV-027.html](./invitations_generees/INV-027.html) |
 | INV-028 | Maman Lauriane | 0995202505 | [INV-028.html](./invitations_generees/INV-028.html) |
 | INV-029 | Prisca gwej | 0995249127 | [INV-029.html](./invitations_generees/INV-029.html) |
