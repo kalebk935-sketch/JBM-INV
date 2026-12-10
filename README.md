@@ -95,23 +95,6 @@ Les libellÃƒÂ©s de couples sont conservÃƒÂ©s tels quÃ¢â‚¬â„¢il
 | INV-085 | Kerene | 0828406291 | [INV-085.html](./invitations_generees/INV-085.html) |
 | INV-086 | Geriel et jephete | 0973664517 | [INV-086.html](./invitations_generees/INV-086.html) |
 | INV-087 | Ãƒâ€°ric et Lauren | 0972304585 | [INV-087.html](./invitations_generees/INV-087.html) |
-
-### INVITÃƒâ€°S Ãƒâ‚¬ CONTACTER Ã¢â‚¬â€ NUMÃƒâ€°RO MANQUANT
-
-| ID | Nom exact | Fichier HTML | CoordonnÃƒÂ©es |
-|---|---|---|---|
-| INV-024 | Anny maman lecky | [INV-024.html](./invitations_generees/INV-024.html) | NumÃƒÂ©ro ÃƒÂ  demander |
-| INV-075 | Couple Cyrille | [INV-075.html](./invitations_generees/INV-075.html) | NumÃƒÂ©ro ÃƒÂ  demander |
-| INV-076 | Couple maÃƒÂ®tre elie banza | [INV-076.html](./invitations_generees/INV-076.html) | NumÃƒÂ©ro ÃƒÂ  demander |
-| INV-077 | Couple pascal Kyungu | [INV-077.html](./invitations_generees/INV-077.html) | NumÃƒÂ©ro ÃƒÂ  demander |
-
-
-## === NOUVELLES INVITATIONS (INV-088 Ãƒâ‚¬ INV-137) ===
-
-49 invitations ajoutÃƒÂ©es ÃƒÂ  partir de **jbm_(M).docx**. Richard C., barrÃƒÂ© dans la source, est exclu. LÃ¢â‚¬â„¢invitation INV-137 a ÃƒÂ©tÃƒÂ© ajoutÃƒÂ©e ÃƒÂ  partir des informations fournies. Les coordonnÃƒÂ©es incertaines ou noms incomplets sont signalÃƒÂ©s dans le tableau.
-
-| ID | Nom de lÃ¢â‚¬â„¢invitÃƒÂ© / Couple | NumÃƒÂ©ro de tÃƒÂ©lÃƒÂ©phone | Fichier HTML |
-|---|---|---|---|
 | INV-088 | Couple Miller | +27 65 144 6605 | [INV-088.html](./invitations_generees/INV-088.html) |
 | INV-089 | Couple Aaron & Tshim | 0853 154 134 | [INV-089.html](./invitations_generees/INV-089.html) |
 | INV-090 | Couple Gomer | NumÃƒÂ©ro manquant | [INV-090.html](./invitations_generees/INV-090.html) |
@@ -162,13 +145,15 @@ Les libellÃƒÂ©s de couples sont conservÃƒÂ©s tels quÃ¢â‚¬â„¢il
 | INV-135 | Couple Papa Lambert | 0999991972 | [INV-135.html](./invitations_generees/INV-135.html) |
 | INV-136 | Couple Erick Rolly | NumÃƒÂ©ro manquant | [INV-136.html](./invitations_generees/INV-136.html) |
 | INV-137 | Couple JosuÃƒÂ© | 0975368242 | [INV-137.html](./invitations_generees/INV-137.html) |
-
 | INV-138 | Roger Kaleta | 0995228866 | [INV-138.html](./invitations_generees/INV-138.html) |
 | INV-139 | Frandzi Malala | 0993142286 | [INV-139.html](./invitations_generees/INV-139.html) |
 | INV-140 | Christian | +260762963006 | [INV-140.html](./invitations_generees/INV-140.html) |
 | INV-141 | Jessica + Alpha | 0977304868 | [INV-141.html](./invitations_generees/INV-141.html) |
 | INV-142 | Michel Mbuyi | Numéro manquant | [INV-142.html](./invitations_generees/INV-142.html) |
 | INV-143 | Angella | +260777905165 | [INV-143.html](./invitations_generees/INV-143.html) |
+| INV-144 | Caïd Mulonge | 0995773800 | [INV-144.html](./invitations_generees/INV-144.html) |
+| INV-145 | Johnathan Kitoko | 0802340450 | [INV-145.html](./invitations_generees/INV-145.html) |
+| INV-146 | Gabriel Kefa | 0894721498 | [INV-146.html](./invitations_generees/INV-146.html) |
 ## Invitation spÃƒÂ©ciale des mariÃƒÂ©s
 
 | ID | Destinataires | Code dÃ¢â‚¬â„¢accÃƒÂ¨s | Fichier HTML |
