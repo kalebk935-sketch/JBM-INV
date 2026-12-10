@@ -10,7 +10,7 @@ Les libellÃƒÂ©s de couples sont conservÃƒÂ©s tels quÃ¢â‚¬â„¢il
 |---|---|---|---|
 | INV-001 | FranÃƒÂ§ois | 0995363131 | [INV-001.html](./invitations_generees/INV-001.html) |
 | INV-002 | Alex | 0997016775 | [INV-002.html](./invitations_generees/INV-002.html) |
-| INV-003 | Cathy | 0856467953 | [INV-003.html](./invitations_generees/INV-003.html) |
+| INV-003 | Fanny | 0977776162 | [INV-003.html](./invitations_generees/INV-003.html) |
 | INV-004 | Pauline | 0998896065 | [INV-004.html](./invitations_generees/INV-004.html) |
 | INV-005 | Willy | 0997013101 | [INV-005.html](./invitations_generees/INV-005.html) |
 | INV-006 | Nathalie | 0999002136 | [INV-006.html](./invitations_generees/INV-006.html) |
@@ -89,7 +89,7 @@ Les libellÃƒÂ©s de couples sont conservÃƒÂ©s tels quÃ¢â‚¬â„¢il
 | INV-079 | Couple diogene kabeza | 0893839044 | [INV-079.html](./invitations_generees/INV-079.html) |
 | INV-080 | Couple maman Lisette | 0999521061 | [INV-080.html](./invitations_generees/INV-080.html) |
 | INV-081 | Natacha et Laetitia | 0848914505 | [INV-081.html](./invitations_generees/INV-081.html) |
-| INV-082 | Couple polemba Gilbert | 0997091082 | [INV-082.html](./invitations_generees/INV-082.html) |
+| INV-082 | Malemba Gilbert | 0997091082 | [INV-082.html](./invitations_generees/INV-082.html) |
 | INV-083 | Nadine biteguera | 0998668893 | [INV-083.html](./invitations_generees/INV-083.html) |
 | INV-084 | Couple papa bako | 0997020635 | [INV-084.html](./invitations_generees/INV-084.html) |
 | INV-085 | Kerene | 0828406291 | [INV-085.html](./invitations_generees/INV-085.html) |

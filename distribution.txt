@@ -3,7 +3,7 @@ LIENS DE DISTRIBUTION — ANCIENNE FOURNIE (INVITATIONS PRÊTES)
 Lien | Numéro | Nom | Mot de passe
 https://jbm1-liard.vercel.app/invitations_generees/INV-001.html#couple | 0995363131 | François | 00335
 https://jbm1-liard.vercel.app/invitations_generees/INV-002.html#couple | 0997016775 | Alex | 00393
-https://jbm1-liard.vercel.app/invitations_generees/INV-003.html#couple | 0856467953 | Cathy | 00509
+https://jbm1-liard.vercel.app/invitations_generees/INV-003.html#couple | 0977776162 | Fanny | 00509
 https://jbm1-liard.vercel.app/invitations_generees/INV-004.html#couple | 0998896065 | Pauline | 01941
 https://jbm1-liard.vercel.app/invitations_generees/INV-005.html#couple | 0997013101 | Willy | 03638
 https://jbm1-liard.vercel.app/invitations_generees/INV-006.html#couple | 0999002136 | Nathalie | 04677
@@ -76,7 +76,7 @@ https://jbm1-liard.vercel.app/invitations_generees/INV-078.html#couple | 0896942
 https://jbm1-liard.vercel.app/invitations_generees/INV-079.html#couple | 0893839044 | Couple diogene kabeza | 64385
 https://jbm1-liard.vercel.app/invitations_generees/INV-080.html#couple | 0999521061 | Couple maman Lisette | 64999
 https://jbm1-liard.vercel.app/invitations_generees/INV-081.html#couple | 0848914505 | Natacha et Laetitia | 65250
-https://jbm1-liard.vercel.app/invitations_generees/INV-082.html#couple | 0997091082 | Couple polemba Gilbert | 65342
+https://jbm1-liard.vercel.app/invitations_generees/INV-082.html#couple | 0997091082 | Malemba Gilbert | 65342
 https://jbm1-liard.vercel.app/invitations_generees/INV-083.html#couple | 0998668893 | Nadine biteguera | 67022
 https://jbm1-liard.vercel.app/invitations_generees/INV-084.html#couple | 0997020635 | Couple papa bako | 67816
 https://jbm1-liard.vercel.app/invitations_generees/INV-085.html#couple | 0828406291 | Kerene | 68162
